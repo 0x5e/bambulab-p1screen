@@ -172,6 +172,7 @@ const nozzleTemp = computed(() => Math.floor(device.value?.nozzle_temper ?? 0))
 .info-cards > .hms img {
   width: 32px;
   height: 32px;
+  object-fit: contain;
   margin-bottom: 12px;
 }
 

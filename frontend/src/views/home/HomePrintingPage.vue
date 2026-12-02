@@ -586,6 +586,7 @@ const handleStop = () => {
 .homepage-running > .card.hms img {
   width: 28px;
   height: 28px;
+  object-fit: contain;
 }
 
 @media (orientation: portrait) {
