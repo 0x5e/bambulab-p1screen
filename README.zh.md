@@ -88,3 +88,7 @@ docker compose up -d
 - [局域网控制协议实现（bambulabs_api）](https://github.com/BambuTools/bambulabs_api)
 - [打印状态码参考（ha-bambulab）](https://github.com/greghesp/ha-bambulab/blob/main/custom_components/bambu_lab/pybambu/const.py)
 - [bambu-printer-manager > docs](https://github.com/synman/bambu-printer-manager/tree/main/docs)
+
+## 致谢
+
+* 感谢 [似曾相识](https://github.com/649766048) 提供的图片资源。

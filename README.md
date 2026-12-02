@@ -87,3 +87,7 @@ Any full-screen web launch method is acceptable. More ideas are welcome.
 - [LAN Control Protocol Implementation (bambulabs_api)](https://github.com/BambuTools/bambulabs_api)
 - [Print State Constants (ha-bambulab)](https://github.com/greghesp/ha-bambulab/blob/main/custom_components/bambu_lab/pybambu/const.py)
 - [bambu-printer-manager > docs](https://github.com/synman/bambu-printer-manager/tree/main/docs)
+
+## Acknowledgments
+
+* Thanks to [似曾相识](https://github.com/649766048) for providing the image resources.
